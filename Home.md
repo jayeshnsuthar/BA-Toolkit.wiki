@@ -2,17 +2,17 @@
 
 # Business Analysis
 
-[Business Analysis Overview](https://drive.google.com/file/d/1YUPJp_gR1jniiluakl5Uh052m-b-RXA8/view?usp=sharing)
+[Business Analysis Overview](https://drive.google.com/file/d/1oi9gCMJKKfCrD5BGV9Gf-xwaezVC0RzQ/view?usp=sharing)
 
-[Business Analysis Modeling Overview](https://drive.google.com/file/d/1pyo9fmoZimreQv49rIKcMULcBIdTYTTk/view?usp=sharing)
+[Business Analysis Modeling Overview](https://drive.google.com/file/d/1eJpCdZoMSrGAr2VTmIoQ58NKyZ8-SnCd/view?usp=sharing)
 
-[In-Depth Guide to User Stories](https://drive.google.com/file/d/1y0-FZ00-Vszj6aMGerERBO5FambnwXw2/view?usp=sharing)
+[In-Depth Guide to User Stories](https://drive.google.com/file/d/1eGJJaat96ICLQvO28ktdnkEMX2G0QebD/view?usp=sharing)
 
 # Collaboration Tools
 
-[Confluence User Guide](https://drive.google.com/file/d/1FfV60bTqvEd1mepJlp-k_ye9CaDIRaCm/view?usp=sharing)
+[Confluence User Guide](https://drive.google.com/file/d/19rONMkeqTKk2_UXhq0G-OyLZKAnNoNPv/view?usp=sharing)
 
-[JIRA User Guide](https://drive.google.com/file/d/1vcxaZLXODw2yqtN4Dy6N49MCmOZBPEI1/view?usp=sharing)
+[JIRA User Guide](https://drive.google.com/file/d/1NvDADbBwTiPuqLQWVGQo-rrOHRd0lk-7/view?usp=sharing)
 
 
 # Data & BI Tools
@@ -23,25 +23,25 @@
 
 ## Excel
 
-[Advanced Excel Formulas & Functions](https://drive.google.com/file/d/1MNBSaHYiq8K_8G-ei1Q2bpDYKWoJU8ns/view?usp=sharing)
+[Advanced Excel Formulas & Functions](https://drive.google.com/file/d/1cV1kn4GbhUU1CtYXF04Rvvq50x9W49-z/view?usp=sharing)
 
-[Excel VBA User Guide](https://drive.google.com/file/d/1ysJNPjTUMR6a1ebP7OgpY7VLzlSqeVXo/view?usp=sharing)
+[Excel VBA User Guide](https://drive.google.com/file/d/1A4trh_PzsF2WuECMe8r-tdEP69xkldvj/view?usp=sharing)
 
 ## Power BI
 
-[Advanced DAX for Power BI](https://drive.google.com/file/d/1QHvpROpy1I0sTi7RE0jO6ZknXCGJ4NQs/view?usp=sharing)
+[Advanced DAX for Power BI](https://drive.google.com/file/d/1Qr75x_o4Kf5SwXNvaRmRMNslntWmBAes/view?usp=sharing)
 
-[Power BI User Guide](https://drive.google.com/file/d/1cSkRIj39OK5uvxSpLOQeLEo82GvRmWxw/view?usp=sharing)
+[Power BI User Guide](https://drive.google.com/file/d/10du2sHgW4coPdVur8EpAg_1-eMJwYnyf/view?usp=sharing)
 
 ## Python
 
-[Interactive Python Dashboards with Plotly & Dash](https://drive.google.com/file/d/1hfqp5eQ6xByVnnbnLZzZELG2PyA3LSwY/view?usp=sharing)
+[Interactive Python Dashboards with Plotly & Dash](https://drive.google.com/file/d/1eXxsZaRjQFqf_tNd1u_nktVbUO5m6fVr/view?usp=sharing)
 
-[Python & Pandas Data Analysis](https://drive.google.com/file/d/1UiSp48LbyWWX5d9ijfPn-WL-VdE26ugb/view?usp=sharing)
+[Python & Pandas Data Analysis](https://drive.google.com/file/d/1NL-J0BTHFwaHmohZoJ6Jm1bL4QUXm7I0/view?usp=sharing)
 
-[Python Excel – OpenPyXL Guide](https://drive.google.com/file/d/1FLOf26i_n9_cMVGgiWVRTE2fTB9Yn8AH/view?usp=sharing)
+[Python Excel – OpenPyXL Guide](https://drive.google.com/file/d/1E6Jd_GLukzLq4qZEfupzEijpLM7jO8ix/view?usp=sharing)
 
-[Python Introduction](https://drive.google.com/file/d/1xRBCuQN9GDgDpciAD5zid2s147AxUF3K/view?usp=sharing)
+[Python Introduction](https://drive.google.com/file/d/1NA7kel9V0bcMrR8bqWfPr0iFg4tWV9g0/view?usp=sharing)
 
 ## R
 
@@ -49,14 +49,14 @@
 
 ## SQL
 
-[SQL User Guide](https://drive.google.com/file/d/15R_bLhS6nVDDxzQD0yscsvmAvaUhexrY/view?usp=sharing)
+[SQL User Guide](https://drive.google.com/file/d/1_z1uz-YsU-vShci73nn0RmpFfOt-BVNX/view?usp=sharing)
 
 ## Tableau
 
-[Tableau User Guide](https://drive.google.com/file/d/1XCFrwGseHn0W9E2EafPK5KmKOA_3D4b2/view?usp=sharing)
+[Tableau User Guide](https://drive.google.com/file/d/1mvrQzpTQWdSH0hkDp2_yXgWLBw43h6Vo/view?usp=sharing)
 
 # Prototyping & UX/UI
 
 ##InVision Studio - TBC
 
-[User Experience Design Essentials - Adobe XD UI UX Design](https://drive.google.com/file/d/1Ewn7aL3PiGKF1Y3iM3nVoFOdz2p5txhm/view?usp=sharing)
+[User Experience Design Essentials - Adobe XD UI UX Design](https://drive.google.com/file/d/1cQ9w__t0UlIK55Gd5aREfc8dOIqbJTkz/view?usp=sharing)
