@@ -2,7 +2,7 @@
 
 # Business Analysis
 
-[Business Analysis Overview](https://drive.google.com/file/d/1oi9gCMJKKfCrD5BGV9Gf-xwaezVC0RzQ/view?usp=sharing)
+[Business Analysis Overview](https://drive.google.com/file/d/1jTuppXhy1EwMP3bifq29tMnsKpFV7IaQ/view?usp=sharing)
 
 [Business Analysis Modeling Overview](https://drive.google.com/file/d/1eJpCdZoMSrGAr2VTmIoQ58NKyZ8-SnCd/view?usp=sharing)
 
