@@ -53,8 +53,6 @@
 
 ## Tableau
 
-##Tableau 20 Advanced User Guide - TBC
-
 [Tableau User Guide](https://drive.google.com/file/d/1mvrQzpTQWdSH0hkDp2_yXgWLBw43h6Vo/view?usp=sharing)
 
 # Prototyping & UX/UI
