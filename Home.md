@@ -8,13 +8,6 @@
 
 [In-Depth Guide to User Stories](https://drive.google.com/file/d/1eGJJaat96ICLQvO28ktdnkEMX2G0QebD/view?usp=sharing)
 
-# Collaboration Tools
-
-[Confluence User Guide](https://drive.google.com/file/d/19rONMkeqTKk2_UXhq0G-OyLZKAnNoNPv/view?usp=sharing)
-
-[JIRA User Guide](https://drive.google.com/file/d/1NvDADbBwTiPuqLQWVGQo-rrOHRd0lk-7/view?usp=sharing)
-
-
 # Data & BI Tools
 
 ## Alteryx
